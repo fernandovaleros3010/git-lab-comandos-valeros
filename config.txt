@@ -1,1 +1,1 @@
-"modo = desarrollo" 
+"modo = desarrollo-y-produccion" 
